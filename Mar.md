@@ -2,6 +2,10 @@ useful Things:
 
 *
 
+* [MORE PODCASTS](https://www.scientificamerican.com/podcast/episode/music-making-artificial-intelligence-is-getting-scary-good/)
+
+
+
 * [Build a delightful GPT-4 prompt for your Markdown docs
 ](https://markprompt.com/)
 
