@@ -2,6 +2,10 @@ useful Things:
 
 *
 
+* [Call yourself titles](https://josem.co/call-yourself-titles/)
+
+
+
 * [MORE PODCASTS](https://www.scientificamerican.com/podcast/episode/music-making-artificial-intelligence-is-getting-scary-good/)
 
 
