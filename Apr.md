@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [](https://openai.com/blog/chatgpt-plugins)
+
+
+
 * [Universal Summarizer](https://kagi.com/summarizer/index.html)
 
 
