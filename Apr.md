@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [HACKADAY](https://hackaday.com/2023/03/17/the-singularity-isnt-here-yet/)
+
+
+
 * [The Status Trap](https://every.to/no-small-plans/the-status-trap)
 
 
