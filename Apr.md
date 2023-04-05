@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Ask HN: Is ChatGPT + Plugins a Google Killer? | Hacker News](https://news.ycombinator.com/item?id=35297602)
+
+
+
 * [HACKADAY](https://hackaday.com/2023/03/22/why-llama-is-a-big-deal/)
 
 
