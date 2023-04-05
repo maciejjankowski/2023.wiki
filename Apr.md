@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Sam Altman wants to convince billions to scan eyes to prove they aren’t bots | Hacker News](https://news.ycombinator.com/item?id=35420895)
+
+
+
 * [The Problems that Attract the Smartest People](https://medium.com/sort-of-like-a-tech-diary/the-problems-that-attract-the-smartest-people-a384d2f8af)
 
 
