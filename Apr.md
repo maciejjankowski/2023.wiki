@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Carl Braun on Communicating Like a Grown-Up](https://fs.blog/carl-braun-communicating/)
+
+
+
 * [chatgpt_wolfram_is_insane](https://old.reddit.com/r/ChatGPT/comments/1205omc/chatgpt_wolfram_is_insane/)
 
 
