@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [HACKADAY](https://hackaday.com/2023/03/22/a-studio-condenser-microphone-for-a-constrained-budget/)
+
+
+
 * [HACKADAY](https://hackaday.com/2023/03/17/the-singularity-isnt-here-yet/)
 
 
