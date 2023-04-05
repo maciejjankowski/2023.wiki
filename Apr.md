@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Problems that Attract the Smartest People](https://medium.com/sort-of-like-a-tech-diary/the-problems-that-attract-the-smartest-people-a384d2f8af)
+
+
+
 * [Carl Braun on Communicating Like a Grown-Up](https://fs.blog/carl-braun-communicating/)
 
 
