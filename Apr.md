@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Habitat Chronicles](http://habitatchronicles.com/2004/04/you-cant-tell-people-anything/)
+
+
+
 * [Ask HN: Tools to learn music theory? | Hacker News](https://news.ycombinator.com/item?id=35272536)
 
 
