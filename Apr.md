@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Henry Marsh: ‘Preparing to die has a lot to do with having had a good life’](https://english.elpais.com/science-tech/2023-04-01/henry-marsh-preparing-to-die-has-a-lot-to-do-with-having-had-a-good-life.html)
+
+
+
 * [Sam Altman wants to convince billions to scan eyes to prove they aren’t bots | Hacker News](https://news.ycombinator.com/item?id=35420895)
 
 
