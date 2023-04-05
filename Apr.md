@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Universal Summarizer](https://kagi.com/summarizer/index.html)
+
+
+
 * [hidden chatgpt plugins](https://twitter.com/rez0__/status/1639259413553750021)
 
 
