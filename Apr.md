@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [](https://twitter.com/rez0__/status/1639259413553750021)
+
+
+
 * [Ask HN: Is ChatGPT + Plugins a Google Killer? | Hacker News](https://news.ycombinator.com/item?id=35297602)
 
 
