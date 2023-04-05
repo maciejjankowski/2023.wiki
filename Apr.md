@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Status Trap](https://every.to/no-small-plans/the-status-trap)
+
+
+
 * [Exploration Days](https://management30.com/practice/exploration-days/)
 
 
