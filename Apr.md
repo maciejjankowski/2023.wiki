@@ -2,11 +2,11 @@ worth checking:
 
 
 
-* [ChatGPT](https://old.reddit.com/r/ChatGPT/comments/1205omc/chatgpt_wolfram_is_insane/)
+* [chatgpt_wolfram_is_insane](https://old.reddit.com/r/ChatGPT/comments/1205omc/chatgpt_wolfram_is_insane/)
 
 
 
-* [Habitat Chronicles](http://habitatchronicles.com/2004/04/you-cant-tell-people-anything/)
+* [you-cant-tell-people-anything Habitat Chronicles](http://habitatchronicles.com/2004/04/you-cant-tell-people-anything/)
 
 
 
@@ -18,7 +18,7 @@ worth checking:
 
 
 
-* [](https://openai.com/blog/chatgpt-plugins)
+* [chatgpt-plugins](https://openai.com/blog/chatgpt-plugins)
 
 
 
