@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [](https://twitter.com/rez0__/status/1639259413553750021)
+* [hidden chatgpt plugins](https://twitter.com/rez0__/status/1639259413553750021)
 
 
 
