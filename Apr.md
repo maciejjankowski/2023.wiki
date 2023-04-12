@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Amitābha](https://en.wikipedia.org/wiki/Amit%C4%81bha)
+
+
+
 * [Vajradhara](https://en.wikipedia.org/wiki/Vajradhara)
 
 
