@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Vajradhara](https://en.wikipedia.org/wiki/Vajradhara)
+
+
+
 * [Amoghasiddhi](https://en.wikipedia.org/wiki/Amoghasiddhi)
 
 
