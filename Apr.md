@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Skandha](https://en.wikipedia.org/wiki/Skandha)
+
+
+
 * [Five Tathāgatas](https://en.wikipedia.org/wiki/Five_Tath%C4%81gatas)
 
 
