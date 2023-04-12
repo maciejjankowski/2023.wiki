@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Mahakala](https://en.wikipedia.org/wiki/Mahakala)
+
+
+
 * [Amitābha](https://en.wikipedia.org/wiki/Amit%C4%81bha)
 
 
