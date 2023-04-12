@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Five Tathāgatas](https://en.wikipedia.org/wiki/Five_Tath%C4%81gatas)
+
+
+
 * [Kleshas (Buddhism)](https://en.wikipedia.org/wiki/Kleshas_(Buddhism))
 
 
