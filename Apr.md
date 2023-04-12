@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Vairocanābhisaṃbodhi Sūtra](https://en.wikipedia.org/wiki/Vairocan%C4%81bhisa%E1%B9%83bodhi_S%C5%ABtra)
+
+
+
 * [Preta](https://en.wikipedia.org/wiki/Preta)
 
 
