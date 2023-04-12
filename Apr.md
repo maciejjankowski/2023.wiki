@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Kleshas (Buddhism)](https://en.wikipedia.org/wiki/Kleshas_(Buddhism))
+
+
+
 * [Refuge in Buddhism](https://en.wikipedia.org/wiki/Refuge_in_Buddhism)
 
 
