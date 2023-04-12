@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Amoghasiddhi](https://en.wikipedia.org/wiki/Amoghasiddhi)
+
+
+
 * [Henry Marsh: ‘Preparing to die has a lot to do with having had a good life’](https://english.elpais.com/science-tech/2023-04-01/henry-marsh-preparing-to-die-has-a-lot-to-do-with-having-had-a-good-life.html)
 
 
