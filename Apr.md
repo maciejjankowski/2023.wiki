@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Wittgenstein's ladder](https://en.wikipedia.org/wiki/Wittgenstein%27s_ladder)
+
+
+
 * [piec-przeszkod](http://sasana.wikidot.com/piec-przeszkod)
 
 
