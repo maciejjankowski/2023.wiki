@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Zręczne środki: Pięć przeszkód](https://mahajana.net/biblioteka/teksty/zreczne-srodki-piec-przeszkod)
+
+
+
 * [Wronger than wrong](https://en.wikipedia.org/wiki/Wronger_than_wrong)
 
 
