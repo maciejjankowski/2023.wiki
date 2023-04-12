@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [O autorze](http://sasana.wikidot.com/piec-przeszkod)
+
+
+
 * [Zręczne środki: Pięć przeszkód](https://mahajana.net/biblioteka/teksty/zreczne-srodki-piec-przeszkod)
 
 
