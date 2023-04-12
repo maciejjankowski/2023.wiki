@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Tantra](https://en.wikipedia.org/wiki/Tantra)
+
+
+
 * [Mahakala](https://en.wikipedia.org/wiki/Mahakala)
 
 
