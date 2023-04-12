@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Preta](https://en.wikipedia.org/wiki/Preta)
+
+
+
 * [Skandha](https://en.wikipedia.org/wiki/Skandha)
 
 
