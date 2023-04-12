@@ -2,6 +2,14 @@ worth checking:
 
 
 
+* [
+          
+            
+          
+        ](https://www.youtube.com/watch?v=oe8lRAIunxs)
+
+
+
 * [Wittgenstein's ladder](https://en.wikipedia.org/wiki/Wittgenstein%27s_ladder)
 
 
