@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [O autorze](http://sasana.wikidot.com/piec-przeszkod)
+* [piec-przeszkod](http://sasana.wikidot.com/piec-przeszkod)
 
 
 
