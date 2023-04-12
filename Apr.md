@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Bhairava](https://en.wikipedia.org/wiki/Bhairava)
+
+
+
 * [Parvati](https://en.wikipedia.org/wiki/Parvati)
 
 
