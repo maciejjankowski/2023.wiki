@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Refuge in Buddhism](https://en.wikipedia.org/wiki/Refuge_in_Buddhism)
+
+
+
 * [Mahakali](https://en.wikipedia.org/wiki/Mahakali)
 
 
