@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Choroba, która łączy w sobie geniusz, depresję i szaleństwo](https://plus.gazetakrakowska.pl/choroba-ktora-laczy-w-sobie-geniusz-depresje-i-szalenstwo/ar/11671288)
+
+
+
 * [solaris](https://www.youtube.com/watch?v=oe8lRAIunxs)
 
 
