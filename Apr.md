@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Chester Grant](https://www.chestergrant.com/summary-dont-make-me-think-revisited-steve-krug)
+
+
+
 * [
 APRIL 15TH, 2023
 Back to flow, it's go time! Building a culture to minimize burn-out.
