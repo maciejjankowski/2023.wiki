@@ -2,6 +2,14 @@ worth checking:
 
 
 
+* [
+APRIL 15TH, 2023
+Back to flow, it's go time! Building a culture to minimize burn-out.
+By Jeffrey M. Barber
+](https://www.adama-platform.com/2023/04/15/going-hard.html)
+
+
+
 * [The Odd Knight of the Cinnamon Shops](https://www.tabletmag.com/sections/arts-letters/articles/odd-knight-cinnamon-shops-bruno-schulz)
 
 
