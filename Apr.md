@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Odd Knight of the Cinnamon Shops](https://www.tabletmag.com/sections/arts-letters/articles/odd-knight-cinnamon-shops-bruno-schulz)
+
+
+
 * [Choroba, która łączy w sobie geniusz, depresję i szaleństwo](https://plus.gazetakrakowska.pl/choroba-ktora-laczy-w-sobie-geniusz-depresje-i-szalenstwo/ar/11671288)
 
 
