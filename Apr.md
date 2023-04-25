@@ -2,7 +2,10 @@ worth checking:
 
 
 
-* [Chester Grant](https://www.chestergrant.com/summary-dont-make-me-think-revisited-steve-krug)
+
+* [A WiFi color Eink picture frame - Intro](https://spritesmods.com/?art=wifipicframe&page=1)
+
+* [summary-dont-make-me-think-revisited-steve-krug](https://www.chestergrant.com/summary-dont-make-me-think-revisited-steve-krug)
 
 
 
