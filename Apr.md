@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Well Ordered Wiki](https://wiki.wellorder.net/post/nostr-intro/)
+
+
+
 * [Derek Parfit: the perfectionist at All Souls](https://www.newstatesman.com/culture/books/2023/04/derek-parfit-perfectionist-philosophy-intellectual-oxford)
 
 
