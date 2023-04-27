@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [3Blue1Brown](https://www.3blue1brown.com/)
+
+
+
 * [Well Ordered Wiki](https://wiki.wellorder.net/post/nostr-intro/)
 
 
