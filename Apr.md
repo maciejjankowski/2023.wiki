@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Derek Parfit: the perfectionist at All Souls](https://www.newstatesman.com/culture/books/2023/04/derek-parfit-perfectionist-philosophy-intellectual-oxford)
+
+
+
 
 * [A WiFi color Eink picture frame - Intro](https://spritesmods.com/?art=wifipicframe&page=1)
 
