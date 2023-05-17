@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A lightweight yet powerful audio-to-MIDI converter with pitch bend detection](https://github.com/spotify/basic-pitch)
+
+
+
 * [Yurt Notes & Calculator](https://simplydifferently.org/Yurt_Notes?page=1#Yurt%20Calculator)
 
 
