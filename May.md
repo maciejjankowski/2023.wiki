@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The DRAKON Language](https://drakonhub.com/en/drakon)
+
+
+
 * [Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality](https://lmsys.org/blog/2023-03-30-vicuna/)
 
 
