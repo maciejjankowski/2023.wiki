@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [GPT makes learning fun again](https://www.vipshek.com/blog/gpt-learning)
+
+
+
 * [MLC LLM](https://mlc.ai/mlc-llm/#iphone)
 
 
