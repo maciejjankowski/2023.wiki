@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Simon Willison’s Weblog](https://simonwillison.net/2023/May/2/prompt-injection-explained/)
+
+
+
 * [Serpent deities (Naga) as guardians of Buddhism.](https://www.centrum-medytacji.com/en/post/serpent-deities-naga-as-guardians-of-buddhism)
 
 
