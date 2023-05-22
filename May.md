@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality](https://lmsys.org/blog/2023-03-30-vicuna/)
+
+
+
 * [Simon Willison’s Weblog](https://simonwillison.net/2023/May/2/prompt-injection-explained/)
 
 
