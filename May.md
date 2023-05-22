@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Serpent deities (Naga) as guardians of Buddhism.](https://www.centrum-medytacji.com/en/post/serpent-deities-naga-as-guardians-of-buddhism)
+
+
+
 * [Taxonomy of procrastination](https://dynomight.net/procrastination/)
 
 
