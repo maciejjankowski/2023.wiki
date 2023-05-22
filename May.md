@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [MLC LLM](https://mlc.ai/mlc-llm/#iphone)
+
+
+
 * [The TOF Spot](http://tofspot.blogspot.com/2013/10/9-great-ptolemaic-smackdown-from.html)
 
 
