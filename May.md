@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The TOF Spot](http://tofspot.blogspot.com/2013/10/9-great-ptolemaic-smackdown-from.html)
+
+
+
 * [The DRAKON Language](https://drakonhub.com/en/drakon)
 
 
