@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [ Having a 20 gig file that you can ask an offline computer almost any question in the world is amazing LocalLLaMA](https://old.reddit.com/r/LocalLLaMA/comments/128tp9n/having_a_20_gig_file_that_you_can_ask_an_offline/)
+
+
+
 * [GPT makes learning fun again](https://www.vipshek.com/blog/gpt-learning)
 
 
