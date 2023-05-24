@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Kanboard](https://kanboard.org/)
+
+
+
 * [Welcome to the Open Buddhist University](https://buddhistuniversity.net/)
 
 
