@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [How To Do Hard Things](https://every.to/no-small-plans/how-to-do-hard-things)
+
+
+
 * [Kanboard](https://kanboard.org/)
 
 
