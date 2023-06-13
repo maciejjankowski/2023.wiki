@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Mental Liquidity](https://collabfund.com/blog/mental-liquidity/)
+
+
+
 * [The Pull Request](https://www.thepullrequest.com/p/why-judaism)
 
 
