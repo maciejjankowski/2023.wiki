@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Eastern philosophy says there is no “self.” Science agrees](https://bigthink.com/the-well/eastern-philosophy-neuroscience-no-self/)
+
+
+
 * [Mental Liquidity](https://collabfund.com/blog/mental-liquidity/)
 
 
