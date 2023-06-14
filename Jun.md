@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [SYMMETRIC VISION](https://www.symmetric-vision.xyz/)
+
+
+
 * [Non-Ordinary States of Consciousness Contest: Psychedelic Cryptography (Innovate)](https://qri.org/blog/psycrypto-contest)
 
 
