@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Non-Ordinary States of Consciousness Contest: Psychedelic Cryptography (Innovate)](https://qri.org/blog/psycrypto-contest)
+
+
+
 * [Eastern philosophy says there is no “self.” Science agrees](https://bigthink.com/the-well/eastern-philosophy-neuroscience-no-self/)
 
 
