@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Qualia Computing](https://qualiacomputing.com/2015/05/22/how-to-secretly-communicate-with-people-on-lsd/)
+
+
+
 * [SYMMETRIC VISION](https://www.symmetric-vision.xyz/)
 
 
