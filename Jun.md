@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [](https://tarotator.com/heptagram/)
+* [heptagram](https://tarotator.com/heptagram/)
 
 
 
