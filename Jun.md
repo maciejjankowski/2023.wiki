@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [the jsomers.net blog.](http://jsomers.net/blog/speed-matters)
+
+
+
 * [Qualia Computing](https://qualiacomputing.com/2015/05/22/how-to-secretly-communicate-with-people-on-lsd/)
 
 
