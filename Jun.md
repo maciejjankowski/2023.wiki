@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [](https://tarotator.com/heptagram/)
+
+
+
 * [the jsomers.net blog.](http://jsomers.net/blog/speed-matters)
 
 
