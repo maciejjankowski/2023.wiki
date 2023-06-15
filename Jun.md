@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Aleister Crowley & William Butler Yeats Get into an Occult Battle, Pitting White Magic Against Black Magic (1900)](https://www.openculture.com/2016/10/aleister-crowley-william-butler-yeats-get-into-an-occult-battle.html)
+
+
+
 * [heptagram](https://tarotator.com/heptagram/)
 
 
