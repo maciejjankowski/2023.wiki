@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [What makes developers productive?](https://jeremymikkola.com/posts/developer_productivity.html)
+
+
+
 * [Jacques Mattheij](https://jacquesmattheij.com/be-consultant/)
 
 
