@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Noahpinion](https://www.noahpinion.blog/p/tokyo-is-the-new-paris)
+
+
+
 * [What makes developers productive?](https://jeremymikkola.com/posts/developer_productivity.html)
 
 
