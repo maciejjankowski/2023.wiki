@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [How to Learn Better in the Digital Age](https://giansegato.com/essays/edutainment-is-not-learning)
+
+
+
 * [How to be a Consultant, a Freelancer, or an Independent Contractor](https://jacquesmattheij.com/be-consultant/)
 
 
