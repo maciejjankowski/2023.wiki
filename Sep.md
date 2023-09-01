@@ -2,7 +2,10 @@ worth checking:
 
 
 
-* [Escaping Flatland](https://www.henrikkarlsson.xyz/p/effort-pieces)
+* [Ask HN: What's the biggest red flag you've encountered during a hiring process? | Hacker News](https://news.ycombinator.com/item?id=37210581)
+
+
+* [slower cadence meant more subscribers](https://www.henrikkarlsson.xyz/p/effort-pieces)
 
 
 
