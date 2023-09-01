@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Cut out everything that’s not surprising](https://sive.rs/d22)
+
+
+
 * [CBT is the ‘gold standard’, but is that just for white people?](https://psyche.co/ideas/cbt-is-the-gold-standard-but-is-that-just-for-white-people)
 
 
