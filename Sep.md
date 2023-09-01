@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Edsger Dijkstra’s One-Day Workweek](https://calnewport.com/edsger-dijkstras-one-day-workweek/)
+
+
+
 * [Cut out everything that’s not surprising](https://sive.rs/d22)
 
 
