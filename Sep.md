@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Psychologia głębi[edytuj]](https://pl.wikipedia.org/wiki/Psychologia_g%C5%82%C4%99bi)
+
+
+
 * [Cnoty teologalne](https://pl.wikipedia.org/wiki/Cnoty_teologalne)
 
 
