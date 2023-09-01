@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [bookbear express](https://www.avabear.xyz/p/therapy-as-a-way-of-aligning-with)
+
+
+
 * [lies we believe about god](https://wmpaulyoung.com/)
 
 
