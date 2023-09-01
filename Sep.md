@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Toxic Positivity](https://rohanrd.xyz/posts/toxic-positivity/)
+
+
+
 * [Praising Children For Effort Rather Than Ability](https://www.oxfordlearning.com/praising-children-for-effort-rather-than-ability/)
 
 
