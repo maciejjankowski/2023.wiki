@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html)
+
+
+
 * [Anecdotal Evidence](https://evidenceanecdotal.blogspot.com/2023/08/the-lack-of-self-deception.html)
 
 
