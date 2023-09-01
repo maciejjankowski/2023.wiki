@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Simon Willison’s Weblog](https://simonwillison.net/2021/Jul/17/standing-out/)
+
+
+
 * [Psychologia głębi[edytuj]](https://pl.wikipedia.org/wiki/Psychologia_g%C5%82%C4%99bi)
 
 
