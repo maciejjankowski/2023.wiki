@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Simon Willison’s Weblog](https://simonwillison.net/2021/Jul/17/standing-out/)
+* [/standing-out](https://simonwillison.net/2021/Jul/17/standing-out/)
 
 
 
