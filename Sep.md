@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [How to avoid KPI psychosis in your organization?](https://blog.promaton.com/how-to-avoid-kpi-psychosis-in-your-organization-5ffc83967f2b)
+
+
+
 * [Ask HN: What's the biggest red flag you've encountered during a hiring process? | Hacker News](https://news.ycombinator.com/item?id=37210581)
 
 
