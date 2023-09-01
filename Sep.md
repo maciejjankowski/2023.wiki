@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Praising Children For Effort Rather Than Ability](https://www.oxfordlearning.com/praising-children-for-effort-rather-than-ability/)
+
+
+
 * [The Dance of Śiva](https://www.asymptotejournal.com/blog/2023/08/09/the-dance-of-siva/)
 
 
