@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A retiring consultant’s advice on consultants | Hacker News](https://news.ycombinator.com/item?id=37207237)
+
+
+
 * [Meditation is more than either stress relief or enlightenment](https://www.vox.com/future-perfect/23836358/meditation-mindfulness-enlightenment-science-contemplative-buddhism-spirituality)
 
 
