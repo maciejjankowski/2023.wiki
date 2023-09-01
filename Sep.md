@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Anecdotal Evidence](https://evidenceanecdotal.blogspot.com/2023/08/the-lack-of-self-deception.html)
+
+
+
 * [How to avoid KPI psychosis in your organization?](https://blog.promaton.com/how-to-avoid-kpi-psychosis-in-your-organization-5ffc83967f2b)
 
 
