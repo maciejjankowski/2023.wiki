@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Trying to become a better developer by learning more about aviation](https://medium.com/@Fcmam5/trying-to-become-a-better-developer-by-learning-more-about-aviation-5241e7092f7e)
+
+
+
 * [/standing-out](https://simonwillison.net/2021/Jul/17/standing-out/)
 
 
