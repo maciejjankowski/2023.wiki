@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [](https://wmpaulyoung.com/)
+
+
+
 * [Team management tips: 10 more ways to kill a team](https://www.dsebastien.net/2020-08-26-10-more-ways-to-kill-a-team/)
 
 
