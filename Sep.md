@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [](https://wmpaulyoung.com/)
+* [lies we believe about god](https://wmpaulyoung.com/)
 
 
 
