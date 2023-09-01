@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Dance of Śiva](https://www.asymptotejournal.com/blog/2023/08/09/the-dance-of-siva/)
+
+
+
 * [therapy as a way of aligning with your subconscious](https://www.avabear.xyz/p/therapy-as-a-way-of-aligning-with)
 
 
