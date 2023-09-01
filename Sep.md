@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [How To Do Hard Things](https://every.to/no-small-plans/how-to-do-hard-things)
+
+
+
 * [How to Learn Better in the Digital Age](https://giansegato.com/essays/edutainment-is-not-learning)
 
 
