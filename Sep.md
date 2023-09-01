@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Anticipatory Failure Determination (AFD)](https://www.npd-solutions.com/afd.html)
+
+
+
 * [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html)
 
 
