@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [CBT is the ‘gold standard’, but is that just for white people?](https://psyche.co/ideas/cbt-is-the-gold-standard-but-is-that-just-for-white-people)
+
+
+
 * [Trying to become a better developer by learning more about aviation](https://medium.com/@Fcmam5/trying-to-become-a-better-developer-by-learning-more-about-aviation-5241e7092f7e)
 
 
