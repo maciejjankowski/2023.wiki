@@ -2,6 +2,11 @@ worth checking:
 
 
 
+* [Why You Should Give
+Up On Your Dreams](https://every.to/no-small-plans/dream-bankruptcy-why-you-should-give-up-on-your-holy-grail)
+
+
+
 * [How To Do Hard Things](https://every.to/no-small-plans/how-to-do-hard-things)
 
 
