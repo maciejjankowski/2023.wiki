@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Escaping Flatland](https://www.henrikkarlsson.xyz/p/effort-pieces)
+
+
+
 * [A retiring consultant’s advice on consultants | Hacker News](https://news.ycombinator.com/item?id=37207237)
 
 
