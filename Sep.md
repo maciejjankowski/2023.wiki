@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Jacques Mattheij](https://jacquesmattheij.com/be-consultant/)
+* [How to be a Consultant, a Freelancer, or an Independent Contractor](https://jacquesmattheij.com/be-consultant/)
 
 
 
