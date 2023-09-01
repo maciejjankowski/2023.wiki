@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [bookbear express](https://www.avabear.xyz/p/therapy-as-a-way-of-aligning-with)
+* [therapy as a way of aligning with your subconscious](https://www.avabear.xyz/p/therapy-as-a-way-of-aligning-with)
 
 
 
