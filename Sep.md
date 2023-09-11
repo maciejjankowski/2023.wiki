@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Illuminationism](https://en.wikipedia.org/wiki/Illuminationism)
+
+
+
 * [Enlightenment in Buddhism](https://en.wikipedia.org/wiki/Enlightenment_in_Buddhism)
 
 
