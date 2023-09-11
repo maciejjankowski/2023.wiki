@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Ask Polly](https://www.ask-polly.com/p/how-do-you-know-when-your-art-is)
+
+
+
 * [An ancient technique can improve your attention span](https://bigthink.com/the-learning-curve/attention/)
 
 
