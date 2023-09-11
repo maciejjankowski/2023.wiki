@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Enlightenment in Buddhism](https://en.wikipedia.org/wiki/Enlightenment_in_Buddhism)
+
+
+
 * [Subitism](https://en.wikipedia.org/wiki/Subitism?fbclid=IwAR06cbHs-QXx_UuoMZny8jHd3ZZXeVn369RV9o-ahlsa6h-LA8nt3RCsfSQ)
 
 
