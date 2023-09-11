@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [An ancient technique can improve your attention span](https://bigthink.com/the-learning-curve/attention/)
+
+
+
 * [Ask HN: What's the most minimal way to setup a shop on personal website? | Hacker News](https://news.ycombinator.com/item?id=37401319)
 
 
