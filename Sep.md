@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Ego death.](https://krisnova.net/posts/ego-death/)
+
+
+
 * [Ego Death | Hacker News](https://news.ycombinator.com/item?id=37215974)
 
 
