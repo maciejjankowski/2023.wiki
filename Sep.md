@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Ego Death | Hacker News](https://news.ycombinator.com/item?id=37215974)
+
+
+
 * [arahanta links](https://www.google.com/search?client=safari&rls=en&q=arahanta&ie=UTF-8&oe=UTF-8)
 
 
