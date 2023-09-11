@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Divine illumination](https://en.wikipedia.org/wiki/Divine_illumination)
+
+
+
 * [Illuminationism](https://en.wikipedia.org/wiki/Illuminationism)
 
 
