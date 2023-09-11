@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Accessibility links](https://www.google.com/search?client=safari&rls=en&q=arahanta&ie=UTF-8&oe=UTF-8)
+
+
+
 * [Nibbāna - SASANA.PL](http://sasana.wikidot.com/nibbana)
 
 
