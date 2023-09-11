@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Gematria](https://en.wikipedia.org/wiki/Gematria)
+
+
+
 * [how-do-you-know-when-your-art-is](https://www.ask-polly.com/p/how-do-you-know-when-your-art-is)
 
 
