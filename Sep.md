@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Ask HN: What's the most minimal way to setup a shop on personal website? | Hacker News](https://news.ycombinator.com/item?id=37401319)
+
+
+
 * [Ego death.](https://krisnova.net/posts/ego-death/)
 
 
