@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Lenny's Newsletter](https://www.lennysnewsletter.com/p/finding-product-market-fit)
+* [finding-product-market-fit](https://www.lennysnewsletter.com/p/finding-product-market-fit)
 
 
 
