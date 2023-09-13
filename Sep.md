@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Lenny's Newsletter](https://www.lennysnewsletter.com/p/finding-product-market-fit)
+
+
+
 * [The Project Gutenberg Open Audiobook Collection](https://marhamilresearch4.blob.core.windows.net/gutenberg-public/Website/index.html)
 
 
