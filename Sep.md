@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [A Canadian study gave $7,500 to homeless people. Here’s how they spent it.](https://www.vox.com/future-perfect/21528569/homeless-poverty-cash-transfer-canada-new-leaf-project)
+
+
+
 * [finding-product-market-fit](https://www.lennysnewsletter.com/p/finding-product-market-fit)
 
 
