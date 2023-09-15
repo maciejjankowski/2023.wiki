@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Cannabis Use Disorder and Subsequent Risk of Psychotic and Nonpsychotic Unipolar Depression and Bipolar Disorder](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2804862)
+
+
+
 * [agency-model - why agencies are stuck at $50k](http://jakobgreenfeld.com/agency-model)
 
 
