@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Jakob Greenfeld](http://jakobgreenfeld.com/agency-model)
+* [agency-model - why agencies are stuck at $50k](http://jakobgreenfeld.com/agency-model)
 
 
 
