@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Use Productive Procrastination to Start a Daunting Task](https://lifehacker.com/use-productive-procrastination-to-start-a-daunting-task-1850845462)
+
+
+
 * [Cannabis Use Disorder and Subsequent Risk of Psychotic and Nonpsychotic Unipolar Depression and Bipolar Disorder](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2804862)
 
 
