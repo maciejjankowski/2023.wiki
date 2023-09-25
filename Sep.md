@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Best Ways to Develop Your Conversational Intelligence](https://lifehacker.com/the-best-ways-to-develop-your-conversational-intelligen-1850792824)
+
+
+
 * [The Most Effective Ways to Read a Room](https://lifehacker.com/the-most-effective-ways-to-read-a-room-1850770621)
 
 
