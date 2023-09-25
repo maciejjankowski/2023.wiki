@@ -2,6 +2,12 @@ worth checking:
 
 
 
+* [
+        Global navigation
+      ](https://github.com/davidhampgonsalves/life-dashboard)
+
+
+
 * [The Difference Between Unplugging and Recharging (and Why It Matters)](https://lifehacker.com/the-difference-between-unplugging-and-recharging-and-w-1850683355)
 
 
