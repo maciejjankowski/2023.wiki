@@ -2,9 +2,7 @@ worth checking:
 
 
 
-* [
-        Global navigation
-      ](https://github.com/davidhampgonsalves/life-dashboard)
+* [life-dashboard e-ink](https://github.com/davidhampgonsalves/life-dashboard)
 
 
 
