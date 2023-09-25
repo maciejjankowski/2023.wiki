@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [The Difference Between Unplugging and Recharging (and Why It Matters)](https://lifehacker.com/the-difference-between-unplugging-and-recharging-and-w-1850683355)
+
+
+
 * [Ask Yourself These Questions When Dealing With Uncertain Situations](https://lifehacker.com/ask-yourself-these-questions-when-dealing-with-uncertai-1850728813)
 
 
