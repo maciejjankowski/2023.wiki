@@ -2,7 +2,7 @@ worth checking:
 
 
 
-* [Download](https://www.openra.net/download/)
+* [OpenRA](https://www.openra.net/download/)
 
 
 
