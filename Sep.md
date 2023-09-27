@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Radio Gotland](https://wilkkick.bandcamp.com/album/radio-gotland?fbclid=IwAR07dSihrdIGcUjJsp0yJ_dpjIUZn3CBRIXw5nlk3GiAaNxcJ3tKoN5Tfd8)
+
+
+
 * [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b/)
 
 
