@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b/)
+
+
+
 * [life-dashboard e-ink](https://github.com/davidhampgonsalves/life-dashboard)
 
 
