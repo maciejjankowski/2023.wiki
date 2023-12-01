@@ -2,4 +2,4 @@ worth checking:
 
 
 
-* [Just added to your cart](https://rotrics.com/products/dexarm)
+* [wielofunkcyjne ramię robota](https://rotrics.com/products/dexarm)
