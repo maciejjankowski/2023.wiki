@@ -2,6 +2,10 @@ worth checking:
 
 
 
+* [High Growth Engineer](https://careercutler.substack.com/p/becoming-a-go-to-person-gets-you)
+
+
+
 * [The Apollo Syndrome](https://www.teamtechnology.co.uk/tt/t-articl/apollo.htm)
 
 
