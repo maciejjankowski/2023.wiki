@@ -1,225 +1,81 @@
-worth checking:
-
-
-
-* [OpenRA](https://www.openra.net/download/)
-
-
-
-* [Radio Gotland](https://wilkkick.bandcamp.com/album/radio-gotland?fbclid=IwAR07dSihrdIGcUjJsp0yJ_dpjIUZn3CBRIXw5nlk3GiAaNxcJ3tKoN5Tfd8)
-
-
-
-* [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b/)
-
-
-
-* [life-dashboard e-ink](https://github.com/davidhampgonsalves/life-dashboard)
-
-
-
-* [The Difference Between Unplugging and Recharging (and Why It Matters)](https://lifehacker.com/the-difference-between-unplugging-and-recharging-and-w-1850683355)
-
-
-
-* [Ask Yourself These Questions When Dealing With Uncertain Situations](https://lifehacker.com/ask-yourself-these-questions-when-dealing-with-uncertai-1850728813)
-
-
-
-* [The Best Ways to Develop Your Conversational Intelligence](https://lifehacker.com/the-best-ways-to-develop-your-conversational-intelligen-1850792824)
-
-
-
-* [The Most Effective Ways to Read a Room](https://lifehacker.com/the-most-effective-ways-to-read-a-room-1850770621)
-
-
-
-* [How Much Garden You Would Need to 100% Survive On](https://lifehacker.com/how-much-garden-you-would-need-to-100-survive-on-1848829190)
-
-
-
-* [Use Productive Procrastination to Start a Daunting Task](https://lifehacker.com/use-productive-procrastination-to-start-a-daunting-task-1850845462)
-
-
-
-* [Cannabis Use Disorder and Subsequent Risk of Psychotic and Nonpsychotic Unipolar Depression and Bipolar Disorder](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2804862)
-
-
-
-* [agency-model - why agencies are stuck at $50k](http://jakobgreenfeld.com/agency-model)
-
-
-
-* [A Canadian study gave $7,500 to homeless people. Here’s how they spent it.](https://www.vox.com/future-perfect/21528569/homeless-poverty-cash-transfer-canada-new-leaf-project)
-
-
-
-* [finding-product-market-fit](https://www.lennysnewsletter.com/p/finding-product-market-fit)
-
-
-
-* [The Project Gutenberg Open Audiobook Collection](https://marhamilresearch4.blob.core.windows.net/gutenberg-public/Website/index.html)
-
-
-
-* [Gematria](https://en.wikipedia.org/wiki/Gematria)
-
-
-
-* [how-do-you-know-when-your-art-is](https://www.ask-polly.com/p/how-do-you-know-when-your-art-is)
-
-
-
-* [An ancient technique can improve your attention span](https://bigthink.com/the-learning-curve/attention/)
-
-
-
-* [Ask HN: What's the most minimal way to setup a shop on personal website? | Hacker News](https://news.ycombinator.com/item?id=37401319)
-
-
-
-* [Ego death.](https://krisnova.net/posts/ego-death/)
-
-
-
-* [Ego Death | Hacker News](https://news.ycombinator.com/item?id=37215974)
-
-
-
-* [arahanta links](https://www.google.com/search?client=safari&rls=en&q=arahanta&ie=UTF-8&oe=UTF-8)
-
-
-
-* [Nibbāna - SASANA.PL](http://sasana.wikidot.com/nibbana)
-
-
-
-* [Xayoo_](https://www.twitch.tv/xayoo_/about)
-
-
-
-* [Divine illumination](https://en.wikipedia.org/wiki/Divine_illumination)
-
-
-
-* [Illuminationism](https://en.wikipedia.org/wiki/Illuminationism)
-
-
-
-* [Enlightenment in Buddhism](https://en.wikipedia.org/wiki/Enlightenment_in_Buddhism)
-
-
-
-* [Subitism](https://en.wikipedia.org/wiki/Subitism?fbclid=IwAR06cbHs-QXx_UuoMZny8jHd3ZZXeVn369RV9o-ahlsa6h-LA8nt3RCsfSQ)
-
-
-
-* [Toxic Positivity](https://rohanrd.xyz/posts/toxic-positivity/)
-
-
-
-* [Praising Children For Effort Rather Than Ability](https://www.oxfordlearning.com/praising-children-for-effort-rather-than-ability/)
-
-
-
-* [The Dance of Śiva](https://www.asymptotejournal.com/blog/2023/08/09/the-dance-of-siva/)
-
-
-
-* [therapy as a way of aligning with your subconscious](https://www.avabear.xyz/p/therapy-as-a-way-of-aligning-with)
-
-
-
-* [lies we believe about god](https://wmpaulyoung.com/)
-
-
-
-* [Team management tips: 10 more ways to kill a team](https://www.dsebastien.net/2020-08-26-10-more-ways-to-kill-a-team/)
-
-
-
-* [Edsger Dijkstra’s One-Day Workweek](https://calnewport.com/edsger-dijkstras-one-day-workweek/)
-
-
-
-* [Cut out everything that’s not surprising](https://sive.rs/d22)
-
-
-
-* [CBT is the ‘gold standard’, but is that just for white people?](https://psyche.co/ideas/cbt-is-the-gold-standard-but-is-that-just-for-white-people)
-
-
-
-* [Trying to become a better developer by learning more about aviation](https://medium.com/@Fcmam5/trying-to-become-a-better-developer-by-learning-more-about-aviation-5241e7092f7e)
-
-
-
-* [/standing-out](https://simonwillison.net/2021/Jul/17/standing-out/)
-
-
-
-* [Psychologia głębi[edytuj]](https://pl.wikipedia.org/wiki/Psychologia_g%C5%82%C4%99bi)
-
-
-
-* [Cnoty teologalne](https://pl.wikipedia.org/wiki/Cnoty_teologalne)
-
-
-
-* [MASTERING THE CORE TEACHINGS OF THE BUDDHA](https://static1.squarespace.com/static/5037f52d84ae1e87f694cfda/t/5ffd1727eb14ac3b416c6889/1610422062492/MCTB2+Complete+PDF+Final+copy.pdf)
-
-
-
-* [Why You Should Give
-Up On Your Dreams](https://every.to/no-small-plans/dream-bankruptcy-why-you-should-give-up-on-your-holy-grail)
-
-
-
-* [How To Do Hard Things](https://every.to/no-small-plans/how-to-do-hard-things)
-
-
-
-* [How to Learn Better in the Digital Age](https://giansegato.com/essays/edutainment-is-not-learning)
-
-
-
-* [How to be a Consultant, a Freelancer, or an Independent Contractor](https://jacquesmattheij.com/be-consultant/)
-
-
-
-* [The key to depression, obesity, alcoholism – and more? Why the vagus nerve is so exciting to scientists](https://www.theguardian.com/society/2023/aug/23/the-key-to-depression-obesity-alcoholism-and-more-why-the-vagus-nerve-is-so-exciting-to-scientists)
-
-
-
-* [Anticipatory Failure Determination (AFD)](https://www.npd-solutions.com/afd.html)
-
-
-
-* [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html)
-
-
-
-* [Anecdotal Evidence](https://evidenceanecdotal.blogspot.com/2023/08/the-lack-of-self-deception.html)
-
-
-
-* [How to avoid KPI psychosis in your organization?](https://blog.promaton.com/how-to-avoid-kpi-psychosis-in-your-organization-5ffc83967f2b)
-
-
-
-* [Ask HN: What's the biggest red flag you've encountered during a hiring process? | Hacker News](https://news.ycombinator.com/item?id=37210581)
-
-
-* [slower cadence meant more subscribers](https://www.henrikkarlsson.xyz/p/effort-pieces)
-
-
-
-* [A retiring consultant’s advice on consultants | Hacker News](https://news.ycombinator.com/item?id=37207237)
-
-
-
-* [Meditation is more than either stress relief or enlightenment](https://www.vox.com/future-perfect/23836358/meditation-mindfulness-enlightenment-science-contemplative-buddhism-spirituality)
-
-
-
-* [Elevator Saga The elevator programming game](https://play.elevatorsaga.com/index.html)
+# Sep 2023
+
+50 links - Work 16 · Music 1 · Fun 3 · Life 30
+
+**On this page:** [Work](#work) · [Music](#music) · [Fun](#fun) · [Life](#life)
+
+<a name="work"></a>
+## Work - AI, code, business
+
+* **A** [Mistral 7B: Open-Source Language Model](https://mistral.ai/news/announcing-mistral-7b/) - Mistral AI releases efficient 7-billion-parameter language model under permissive Apache 2.0 license.  · [#llm](Index-by-Tag#llm) [#open-source](Index-by-Tag#open-source) [#mistral](Index-by-Tag#mistral) · [M](For-Maciek)
+* **A** [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html) - Mechanistic interpretability research: how neural networks represent multiple concepts per neuron.  · [#ai](Index-by-Tag#ai) [#machine-learning](Index-by-Tag#machine-learning) [#interpretability](Index-by-Tag#interpretability)
+* **B** [The Most Effective Ways to Read a Room](https://lifehacker.com/the-most-effective-ways-to-read-a-room-1850770621) - Social intelligence techniques for perceiving group dynamics and adapting communication accordingly.  · [#communication](Index-by-Tag#communication) [#social-intelligence](Index-by-Tag#social-intelligence) [#psychology](Index-by-Tag#psychology)
+* **B** [Developing Your Conversational Intelligence](https://lifehacker.com/the-best-ways-to-develop-your-conversational-intelligen-1850792824) - Techniques for improving interpersonal communication skills and emotional intelligence in dialogue.  · [#communication](Index-by-Tag#communication) [#psychology](Index-by-Tag#psychology) [#emotional-intelligence](Index-by-Tag#emotional-intelligence)
+* **B** [The mathematical reason why agencies get stuck at $50k MRR](http://jakobgreenfeld.com/agency-model) - Mathematical model of why service agencies plateau at $50k/month revenue unless they restructure.  · [#business](Index-by-Tag#business) [#agency-model](Index-by-Tag#agency-model) [#scaling](Index-by-Tag#scaling)
+* **B** [When I have a slower publishing cadence my blog grows faster](https://www.henrikkarlsson.xyz/p/effort-pieces) - Counter-intuitive: fewer substantial pieces drive readership better than frequent posting.  · [#content-strategy](Index-by-Tag#content-strategy) [#publishing](Index-by-Tag#publishing) [#growth](Index-by-Tag#growth)
+* **B** [A retiring consultant's advice on consultants](https://news.ycombinator.com/item?id=37207237) - Practical career wisdom on project selection, relationships, and consulting craft.  · [#consulting](Index-by-Tag#consulting) [#business](Index-by-Tag#business) [#career](Index-by-Tag#career)
+* **B** [Team management tips: 10 more ways to kill a team](https://www.dsebastien.net/2020-08-26-10-more-ways-to-kill-a-team/) - Practical guide to team dynamics: organizational anti-patterns that destroy teams.  · [#management](Index-by-Tag#management) [#leadership](Index-by-Tag#leadership) [#team-dynamics](Index-by-Tag#team-dynamics)
+* **B** [Ask HN: What's the biggest red flag in hiring?](https://news.ycombinator.com/item?id=37210581) - Hacker News discussion on hiring red flags and what experienced recruiters watch.  · [#hiring](Index-by-Tag#hiring) [#management](Index-by-Tag#management) [#recruitment](Index-by-Tag#recruitment)
+* **B** [A guide for finding product-market fit in B2B](https://www.lennysnewsletter.com/p/finding-product-market-fit) - Practical steps for discovering and validating product-market fit in B2B sales.  · [#product-market-fit](Index-by-Tag#product-market-fit) [#b2b](Index-by-Tag#b2b) [#strategy](Index-by-Tag#strategy)
+* **B** [Cut out everything that's not surprising](https://sive.rs/d22) - Derek Sivers on curation: keep only insights that shift thinking, delete rest.  · [#content-strategy](Index-by-Tag#content-strategy) [#curation](Index-by-Tag#curation) [#writing](Index-by-Tag#writing)
+* **B** [Edsger Dijkstra's One-Day Workweek](https://calnewport.com/edsger-dijkstras-one-day-workweek/) - Cal Newport on how legendary Dijkstra managed deep work through radical focus.  · [#productivity](Index-by-Tag#productivity) [#deep-work](Index-by-Tag#deep-work) [#focus](Index-by-Tag#focus)
+* **B** [How to avoid KPI psychosis in your organization?](https://blog.promaton.com/how-to-avoid-kpi-psychosis-in-your-organization-5ffc83967f2b) - Building healthy measurement culture where metrics inform rather than dictate.  · [#management](Index-by-Tag#management) [#metrics](Index-by-Tag#metrics) [#organizational-culture](Index-by-Tag#organizational-culture)
+* **C** [Ask HN: What's the most minimal way to setup a shop on personal website?](https://news.ycombinator.com/item?id=37401319) - Discussion on selling digital products with minimal infrastructure and payment overhead.  · [#e-commerce](Index-by-Tag#e-commerce) [#web-development](Index-by-Tag#web-development) [#diy](Index-by-Tag#diy)
+* **C** [Trying to become a better developer by learning more about aviation](https://medium.com/@Fcmam5/trying-to-become-a-better-developer-by-learning-more-about-aviation-5241e7092f7e) - Cross-disciplinary learning: how studying aviation improved software design thinking.  · [#learning](Index-by-Tag#learning) [#software-development](Index-by-Tag#software-development) [#cross-discipline](Index-by-Tag#cross-discipline)
+* **D** [Anticipatory Failure Determination](https://www.npd-solutions.com/afd.html) - (unverified - page not reachable) Engineering methodology for proactive risk identification.  · [#quality](Index-by-Tag#quality) [#risk-management](Index-by-Tag#risk-management) [#engineering](Index-by-Tag#engineering) · [archived](https://web.archive.org/web/20250208060459/https://www.npd-solutions.com/afd.html)
+
+<a name="music"></a>
+## Music - synths, MIDI, audio
+
+* **C** [Radio Gotland](https://wilkkick.bandcamp.com/album/radio-gotland?fbclid=IwAR07dSihrdIGcUjJsp0yJ_dpjIUZn3CBRIXw5nlk3GiAaNxcJ3tKoN5Tfd8) - Six-track ambient or experimental music album by Wojciech Wilk on Bandcamp platform.  · [#music](Index-by-Tag#music) [#bandcamp](Index-by-Tag#bandcamp) [#album](Index-by-Tag#album) · [M](For-Maciek)
+
+<a name="fun"></a>
+## Fun - hardware, retro, maker, video
+
+* **B** [Life Dashboard: E-Ink Kindle Dashboard](https://github.com/davidhampgonsalves/life-dashboard) - Hacked Kindle runs low-power e-ink dashboard for personal data and life tracking display.  · [#electronics](Index-by-Tag#electronics) [#maker](Index-by-Tag#maker) [#kindle-hacking](Index-by-Tag#kindle-hacking) · [M](For-Maciek)
+* **B** [Elevator Saga — the elevator programming game](https://play.elevatorsaga.com/index.html) - Browser-based programming game: write JavaScript to control elevator logic and systems.  · [#programming](Index-by-Tag#programming) [#game](Index-by-Tag#game) [#learning](Index-by-Tag#learning) · [M](For-Maciek)
+* **C** [OpenRA: Classic RTS Recreated](https://www.openra.net/download/) - Open-source recreation of command-and-conquer era strategy games for modern operating systems.  · [#retro-gaming](Index-by-Tag#retro-gaming) [#open-source](Index-by-Tag#open-source) [#games](Index-by-Tag#games) · [M](For-Maciek)
+
+<a name="life"></a>
+## Life - health, learning, admin
+
+* **A** [Mastering the Core Teachings of the Buddha](https://static1.squarespace.com/static/5037f52d84ae1e87f694cfda/t/5ffd1727eb14ac3b416c6889/1610422062492/MCTB2+Complete+PDF+Final+copy.pdf) - Daniel Ingram's comprehensive guide to Buddhist meditation practice and stages.  · [#buddhism](Index-by-Tag#buddhism) [#meditation](Index-by-Tag#meditation) [#spirituality](Index-by-Tag#spirituality)
+* **B** [Productive Procrastination: Starting Difficult Tasks](https://lifehacker.com/use-productive-procrastination-to-start-a-daunting-task-1850845462) - Leverage productive procrastination by switching to related tasks to overcome work initiation resistance.  · [#productivity](Index-by-Tag#productivity) [#psychology](Index-by-Tag#psychology) [#procrastination](Index-by-Tag#procrastination)
+* **B** [Cannabis Use Disorder and Risk of Depression](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2804862) - Cohort study examining association between cannabis disorder and unipolar/bipolar depression risk.  · [#health](Index-by-Tag#health) [#cannabis](Index-by-Tag#cannabis) [#mental-health](Index-by-Tag#mental-health)
+* **B** [Unplugging vs. Recharging: Psychological Renewal](https://lifehacker.com/the-difference-between-unplugging-and-recharging-and-w-1850683355) - Distinction between disengagement and genuine recovery for sustained productivity and wellbeing.  · [#psychology](Index-by-Tag#psychology) [#wellness](Index-by-Tag#wellness) [#productivity](Index-by-Tag#productivity)
+* **B** [The vagus nerve: key to depression, obesity, alcoholism treatment](https://www.theguardian.com/society/2023/aug/23/the-key-to-depression-obesity-alcoholism-and-more-why-the-vagus-nerve-is-so-exciting-to-scientists) - Guardian investigation into vagus nerve stimulation as therapeutic mental and physical health.  · [#health](Index-by-Tag#health) [#neuroscience](Index-by-Tag#neuroscience) [#wellness](Index-by-Tag#wellness)
+* **B** [Questions for Dealing With Uncertain Situations](https://lifehacker.com/ask-yourself-these-questions-when-dealing-with-uncertai-1850728813) - Decision framework and reflection prompts for navigating ambiguity and organizational change.  · [#psychology](Index-by-Tag#psychology) [#decision-making](Index-by-Tag#decision-making) [#uncertainty](Index-by-Tag#uncertainty)
+* **B** [Meditation is more than stress relief or enlightenment](https://www.vox.com/future-perfect/23836358/meditation-mindfulness-enlightenment-science-contemplative-buddhism-spirituality) - Vox on meditation science beyond clichés: diverse cognitive and spiritual benefits.  · [#meditation](Index-by-Tag#meditation) [#buddhism](Index-by-Tag#buddhism) [#science](Index-by-Tag#science)
+* **B** [Nibbāna](http://sasana.wikidot.com/nibbana) - Polish Buddhist resource explaining Nirvana and enlightenment in Buddhist practice.  · [#buddhism](Index-by-Tag#buddhism) [#nirvana](Index-by-Tag#nirvana) [#spirituality](Index-by-Tag#spirituality)
+* **B** [An ancient technique can improve your attention span](https://bigthink.com/the-learning-curve/attention/) - Ancient meditation or focus technique shown to build attention and concentration.  · [#attention](Index-by-Tag#attention) [#productivity](Index-by-Tag#productivity) [#wellness](Index-by-Tag#wellness) · [archived](https://web.archive.org/web/20251028201122/https://bigthink.com/the-learning-curve/attention/)
+* **B** [Psychologia głębi](https://pl.wikipedia.org/wiki/Psychologia_g%C5%82%C4%99bi) - Polish Wikipedia article on depth psychology, Jung, and psychoanalytic tradition.  · [#psychology](Index-by-Tag#psychology) [#jung](Index-by-Tag#jung) [#psychoanalysis](Index-by-Tag#psychoanalysis)
+* **B** [Sudden awakening](https://en.wikipedia.org/wiki/Subitism?fbclid=IwAR06cbHs-QXx_UuoMZny8jHd3ZZXeVn369RV9o-ahlsa6h-LA8nt3RCsfSQ) - Buddhist doctrine of sudden enlightenment versus gradual awakening, Zen emphasis.  · [#buddhism](Index-by-Tag#buddhism) [#zen](Index-by-Tag#zen) [#enlightenment](Index-by-Tag#enlightenment)
+* **B** [CBT is the 'gold standard', but is that just for white people?](https://psyche.co/ideas/cbt-is-the-gold-standard-but-is-that-just-for-white-people) - Psyche examines CBT evidence base and challenges of cultural therapy adaptation.  · [#psychology](Index-by-Tag#psychology) [#therapy](Index-by-Tag#therapy) [#cultural-adaptation](Index-by-Tag#cultural-adaptation)
+* **B** [How Do You Know When Your Art Is Good?](https://www.ask-polly.com/p/how-do-you-know-when-your-art-is) - Essay on how uncertainty drives creative growth better than external validation.  · [#art](Index-by-Tag#art) [#creativity](Index-by-Tag#creativity) [#self-doubt](Index-by-Tag#self-doubt) · [M](For-Maciek)
+* **B** [therapy as a way of aligning with your subconscious](https://www.avabear.xyz/p/therapy-as-a-way-of-aligning-with) - Personal essay on therapy as practice for integrating conscious and unconscious.  · [#therapy](Index-by-Tag#therapy) [#psychology](Index-by-Tag#psychology) [#self-work](Index-by-Tag#self-work)
+* **B** [Ego death](https://krisnova.net/posts/ego-death/) - How social media amplifies ego and external validation, robbing deeper meaning.  · [#philosophy](Index-by-Tag#philosophy) [#ego](Index-by-Tag#ego) [#social-media](Index-by-Tag#social-media)
+* **B** [Toxic Positivity](https://rohanrd.xyz/posts/toxic-positivity/) - Essay on how forced positivity in culture harms authentic emotional expression.  · [#psychology](Index-by-Tag#psychology) [#positivity](Index-by-Tag#positivity) [#wellness](Index-by-Tag#wellness) · [archived](https://web.archive.org/web/20240419130151/https://rohanrd.xyz/posts/toxic-positivity/)
+* **B** [Project Gutenberg Open Audiobook Collection](https://marhamilresearch4.blob.core.windows.net/gutenberg-public/Website/index.html) - Thousands of free audiobooks powered by Microsoft AI, audio learning resource.  · [#audiobooks](Index-by-Tag#audiobooks) [#learning](Index-by-Tag#learning) [#free-resources](Index-by-Tag#free-resources)
+* **B** [Enlightenment in Buddhism](https://en.wikipedia.org/wiki/Enlightenment_in_Buddhism) - Overview of enlightenment as highest spiritual goal in Buddhist cultivation.  · [#buddhism](Index-by-Tag#buddhism) [#enlightenment](Index-by-Tag#enlightenment) [#spirituality](Index-by-Tag#spirituality)
+* **B** [The Lack of Self Deception](https://evidenceanecdotal.blogspot.com/2023/08/the-lack-of-self-deception.html) - Psychology essay on self-deception, blind spots, and honest self-assessment.  · [#psychology](Index-by-Tag#psychology) [#self-awareness](Index-by-Tag#self-awareness) [#cognition](Index-by-Tag#cognition)
+* **B** [Divine illumination](https://en.wikipedia.org/wiki/Divine_illumination) - Philosophical concept of human thought aided by divine grace in mysticism.  · [#philosophy](Index-by-Tag#philosophy) [#mysticism](Index-by-Tag#mysticism) [#spirituality](Index-by-Tag#spirituality)
+* **B** [Illuminationism](https://en.wikipedia.org/wiki/Illuminationism) - Islamic Sufi philosophy of illumination (Ishraq) introduced by Suhrawardi.  · [#philosophy](Index-by-Tag#philosophy) [#sufism](Index-by-Tag#sufism) [#mysticism](Index-by-Tag#mysticism)
+* **B** [How to Learn Better in the Digital Age](https://giansegato.com/essays/edutainment-is-not-learning) - Gian Segato on why edutainment feels like learning but doesn't stick.  · [#learning](Index-by-Tag#learning) [#education](Index-by-Tag#education) [#psychology](Index-by-Tag#psychology)
+* **C** [A Canadian study gave $7,500 to homeless people. Here's how they spent it.](https://www.vox.com/future-perfect/21528569/homeless-poverty-cash-transfer-canada-new-leaf-project) - Evidence that unconditional cash transfers to homeless individuals effectively reduce homelessness.  · [#social-policy](Index-by-Tag#social-policy) [#cash-transfer](Index-by-Tag#cash-transfer)
+* **C** [Self-Sufficient Gardening: Food Production Calculations](https://lifehacker.com/how-much-garden-you-would-need-to-100-survive-on-1848829190) - Guide to calculating garden size and production needed for complete food self-sufficiency.  · [#gardening](Index-by-Tag#gardening) [#sustainability](Index-by-Tag#sustainability) [#self-sufficiency](Index-by-Tag#self-sufficiency)
+* **C** [Praising Children for Effort Rather Than Ability](https://www.oxfordlearning.com/praising-children-for-effort-rather-than-ability/) - Research on growth mindset: effort praise builds learner resilience over ability praise.  · [#parenting](Index-by-Tag#parenting) [#psychology](Index-by-Tag#psychology) [#education](Index-by-Tag#education)
+* **C** [Author of the Shack Books | Wm. Paul Young](https://wmpaulyoung.com/) - Christian theologian and author exploring unconventional faith and spirituality.  · [#spirituality](Index-by-Tag#spirituality) [#fiction](Index-by-Tag#fiction) [#christianity](Index-by-Tag#christianity)
+* **C** [Gematria](https://en.wikipedia.org/wiki/Gematria) - Numerological practice of interpreting words and phrases as numbers in Hebrew.  · [#numerology](Index-by-Tag#numerology) [#kabbalah](Index-by-Tag#kabbalah) [#hebrew](Index-by-Tag#hebrew)
+* **C** [Cnoty teologalne](https://pl.wikipedia.org/wiki/Cnoty_teologalne) - Polish Wikipedia article on the three theological virtues in Christianity.  · [#theology](Index-by-Tag#theology) [#philosophy](Index-by-Tag#philosophy) [#christianity](Index-by-Tag#christianity)
+* **C** [The Dance of Śiva](https://www.asymptotejournal.com/blog/2023/08/09/the-dance-of-siva/) - Hindu philosophy essay on Śiva's cosmic dance as metaphor for creation.  · [#hinduism](Index-by-Tag#hinduism) [#philosophy](Index-by-Tag#philosophy) [#spirituality](Index-by-Tag#spirituality)
+* **C** [Ego Death | Hacker News](https://news.ycombinator.com/item?id=37215974) - Hacker News discussion thread on ego and social media effects.  · [#philosophy](Index-by-Tag#philosophy) [#ego](Index-by-Tag#ego) [#social-media](Index-by-Tag#social-media)
+
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2023**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2018](https://github.com/maciejjankowski/2018/wiki) · [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
